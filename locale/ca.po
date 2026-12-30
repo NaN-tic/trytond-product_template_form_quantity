@@ -50,3 +50,8 @@ msgstr "Usuari de modificació"
 msgctxt "model:stock.configuration.product_template_form_quantity,name:"
 msgid "Stock Configuration Product Template Form Quantity"
 msgstr "Configuració Stock formulari quantitat de plantilla de producte"
+
+msgctxt "model:stock.configuration.product_template_form_quantity,string:"
+msgid "Stock Configuration Product Template Form Quantity"
+msgstr ""
+"Quantitat del formulari de plantilla de producte a la configuració d'estoc"
